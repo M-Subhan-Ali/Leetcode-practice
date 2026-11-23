@@ -16,4 +16,27 @@ const DuplicateArrayelements = (nums) => {
     return false
 }
 
-console.log(DuplicateArrayelements(nums))
+// console.log(DuplicateArrayelements(nums))
+
+
+// //problem count character  number 
+// j : 1 , a: 2      
+
+const word = "Cloudpacer Cloudbaser Clouding";
+
+const frequency = {};
+
+function CountChar(word, frequency) {
+    for (let i = 0; i < word.length; i++) {
+        let char = word[i];
+        if (frequency[char]) {
+            frequency[char] = frequency[char] + 1;
+        } else {
+            frequency[char] = 1
+        }
+    }
+
+    return frequency
+}
+
+console.log(CountChar(word, frequency))
